@@ -546,19 +546,38 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@trpc/client@npm:^10.29.1":
-  version: 10.29.1
-  resolution: "@trpc/client@npm:10.29.1"
+"@trpc/client@npm:^11.36.14":
+  version: 11.36.14
+  resolution: "@trpc/client@npm:11.36.14"
   peerDependencies:
-    "@trpc/server": 10.29.1
-  checksum: b617edb56e9ec7fa0665703761c666244e58b8a9da5a2fffcdef880cdde7ec8c92c20d1362ac1c836904518d94db247ec286cc17e01fc4eea41b7cafbf3479fe
+    "@trpc/server": 11.36.14
+    typescript: ">=5.7.2"
+  checksum: 7220dd083640181b4f5e63483e61ffd061065e697ef53412fb03c8e411671c0eedea607a0fe0f72774112505d4c8c048ee48b6fed9deba4449affcce8e3b1afb
   languageName: node
   linkType: hard
 
-"@trpc/server@npm:^10.29.1":
-  version: 10.29.1
-  resolution: "@trpc/server@npm:10.29.1"
-  checksum: d31ac9921764aea774ef14ae3d9d4c7cb245582dde7f75facd355732043eb9d697a8584c19377dce9acdf9b21f473917f77842fda29eb77fd604484e23b42ded
+"@trpc/server@npm:^11.36.14":
+  version: 11.36.14
+  resolution: "@trpc/server@npm:11.36.14"
+  peerDependencies:
+    "@types/aws-lambda": "*"
+    "@types/express": "*"
+    "@types/ws": "*"
+    fastify: "*"
+    next: "*"
+    typescript: ">=5.7.2"
+  peerDependenciesMeta:
+    "@types/aws-lambda":
+      optional: true
+    "@types/express":
+      optional: true
+    "@types/ws":
+      optional: true
+    fastify:
+      optional: true
+    next:
+      optional: true
+  checksum: 623f01a8332fb5bf76a4f822025857ae5ce2c74e5c6d8b43a86828293207e8debfa8d2e28a598e8f44a97b5edfe564d7605427056280070e38c5e04ce98583ae
   languageName: node
   linkType: hard
 
@@ -3432,8 +3451,8 @@ __metadata:
     "@sapphire/shapeshift": ^3.9.2
     "@sveltejs/adapter-auto": ^2.0.0
     "@sveltejs/kit": ^1.20.2
-    "@trpc/client": ^10.29.1
-    "@trpc/server": ^10.29.1
+    "@trpc/client": ^11.36.14
+    "@trpc/server": ^11.36.14
     "@typescript-eslint/eslint-plugin": ^5.45.0
     "@typescript-eslint/parser": ^5.45.0
     discord-api-types: ^0.37.43
